@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Dodde Trisanthi
 
-<!--
-**DTrisanthi24/DTrisanthi24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a B.Tech CSE graduate (CGPA 8.54) focused on building responsive, user-friendly web applications and learning scalable backend development.
 
-Here are some ideas to get you started:
+- **Frontend:** HTML, CSS, JavaScript
+- **Learning:** React, Bootstrap 5
+- **Backend exposure:** Core Java, Spring Boot, REST APIs, JDBC, MySQL
+- **Tools:** GitHub, Maven, Apache Tomcat, Eclipse IDE
+- **Projects:** Responsive Portfolio WebPage, Smart DOB Analyzer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I’m looking for:** Frontend Developer fresher roles where I can contribute to clean UI, responsive design, and JavaScript-driven interfaces.
+
+**Connect with me:**  
+- LinkedIn: https://www.linkedin.com/in/dodde-trisanthi-17a08431a  
+- Email: trishan7975@gmail.com
+
